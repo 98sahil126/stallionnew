@@ -1,0 +1,487 @@
+.hero {
+            min-height: 70vh;
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 0 4rem;
+        }
+
+.hero-overlay {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(
+                135deg,
+                rgb(13, 37, 84) 0%,
+                rgba(15, 31, 61, 0.914) 50%,
+                rgba(217, 33, 42, 0.956) 100%
+            );
+            z-index: 1;
+        } 
+ 
+ .hero-title {
+        
+            font-size: 4rem;
+            font-weight: 900;
+            color: white;
+            line-height: 1.1;
+            margin-bottom: 2rem;
+            letter-spacing: -3px;
+            opacity: 0;
+        }
+ 
+ 
+ 
+  @media (max-width: 640px) {
+            .hero-title {
+                font-size: 2.5rem;
+                letter-spacing: -1px;
+            }
+        }
+
+
+
+
+
+
+
+
+        /* who we are */
+
+
+
+         .stallion-wrapper {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 80px 40px;
+        }
+
+        .intro-block {
+            text-align: center;
+            max-width: 900px;
+            margin: 0 auto 100px;
+        }
+
+        .tag-label {
+            font-size: 0.9em;
+            color: #d92129;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .primary-heading {
+            font-size: 3.5em;
+            color: #1e3460;
+            font-weight: 800;
+            margin-bottom: 30px;
+            line-height: 1.2;
+        }
+
+        .description-text {
+            font-size: 1.2em;
+            line-height: 1.9;
+            color: #546e7a;
+            font-weight: 400;
+        }
+
+        .purpose-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 60px;
+            margin-bottom: 120px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .purpose-item {
+            position: relative;
+            padding: 50px 40px;
+            background: #ffffff;
+            border-radius: 0;
+            transition: all 0.4s ease;
+        }
+
+        .purpose-item::before {
+            content: '';
+            position: absolute; 
+            left: 0;
+            top: 0;
+            width: 5px;
+            height: 100%;
+            background: linear-gradient(180deg, #d92129 0%, #1e3460 100%);
+            transition: width 0.5s ease;
+        }
+
+        .purpose-item:hover::before {
+            width: 100%;
+            opacity: 0.03;
+        }
+
+        .category-tag {
+            font-size: 0.85em;
+            color: #d92129;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 20px;
+        }
+
+        .purpose-item h2 {
+            font-size: 2.2em;
+            color: #1e3460;
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+
+        .purpose-item p {
+            font-size: 1.1em;
+            line-height: 1.9;
+            color: #546e7a;
+        }
+
+
+
+
+
+
+        .principles-section {
+            background: linear-gradient(135deg, #1e3460 0%, #2d4a7c 100%);
+            padding: 90px 60px;
+            position: relative;
+        }
+
+        .principles-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 40%;
+            height: 100%;
+            background: linear-gradient(135deg, transparent 0%, rgba(217, 33, 41, 0.1) 100%);
+        }
+
+        .principles-title {
+            text-align: center;
+            margin-bottom: 70px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .principles-title h2 {
+            font-size: 2.8em;
+            color: #ffffff;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .principles-title p {
+            font-size: 1.1em;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .pillars-layout {
+            display: grid;
+            grid-template-columns: repeat(5, 1fr);
+            gap: 30px;
+            position: relative;
+            z-index: 1;
+            max-width: 1300px;
+            margin: 0 auto;
+        }
+
+        .pillar-box {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 40px 30px;
+            border-radius: 12px;
+            text-align: center;
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .pillar-box::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, #d92129 0%, #ff4755 100%);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+            z-index: -1;
+        }
+
+        .pillar-box:hover {
+            transform: translateY(-10px);
+            border-color: rgba(217, 33, 41, 0.5);
+        }
+
+        .pillar-box:hover::before {
+            opacity: 1;
+        }
+
+        .pillar-symbol {
+            font-size: 2.5em;
+            margin-bottom: 20px;
+            filter: grayscale(100%) brightness(200%);
+        }
+
+        .pillar-box h3 {
+            font-size: 1.4em;
+            color: #ffffff;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .pillar-box p {
+            font-size: 0.95em;
+            color: rgba(255, 255, 255, 0.85);
+            line-height: 1.6;
+        }
+
+        @media (max-width: 1024px) {
+            .pillars-layout {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            
+            .purpose-grid {
+                gap: 40px;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .stallion-wrapper {
+                padding: 60px 25px;
+            }
+
+            .primary-heading {
+                font-size: 2.5em;
+            }
+
+            .purpose-grid {
+                grid-template-columns: 1fr;
+                gap: 50px;
+                margin-bottom: 80px;
+            }
+
+            .principles-section {
+                padding: 60px 30px;
+                margin: 0 -25px;
+            }
+
+            .pillars-layout {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+
+            .principles-title h2 {
+                font-size: 2em;
+            }
+        }
+
+
+
+
+
+
+
+
+
+
+
+        /* facility */
+
+        
+
+        /* why choose us */
+
+    .diagonal-section {
+            position: relative;
+            padding: 150px 0;
+            /* margin-top: 100px; */
+            overflow: hidden;
+            background-color: #f5f8ff;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 0 40px;
+        }
+
+        .section-title {
+            position: relative;
+            margin-bottom: 150px;
+            overflow: hidden;
+            text-align: center;
+        }
+
+
+        .title-mask {
+            overflow: hidden;
+            height: 50px;
+        }
+
+        .split-title {
+            font-size: 2.5rem;
+            font-weight: bold;
+            letter-spacing: -2px;
+            line-height: 1;
+            margin: 0;
+            color: #1e3460;
+            display: inline-block;
+            transform: translateY(100%);
+            opacity: 0;
+        }
+
+    
+        .title-line {
+            width: 100%;
+            height: 1px;
+            background-color: rgba(10, 37, 64, 0.101);
+            margin: 40px 0;
+            position: relative;
+            transform: scaleX(0);
+            transform-origin: left;
+        }
+
+        .title-tagline {
+            font-size: 18px;
+            font-weight: 400;
+            color: #6b6b6b;
+            margin-top: 20px;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        .advantages-container {
+            position: relative;
+        }
+
+        .advantage-line {
+            position: absolute;
+            top: 0;
+            left: 50px;
+            height: 0%; /* Start at 0% height for animation */
+            width: 1px;
+            background-color: #d92129;
+        }
+
+        .advantage-item {
+            display: flex;
+            margin-bottom: 120px;
+            position: relative;
+            opacity: 0;
+        }
+
+        .advantage-marker {
+            position: relative;
+            min-width: 100px;
+        }
+
+        .advantage-dot {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background-color: #d92129;
+            position: absolute;
+            top: 10px;
+            left: 42px;
+            z-index: 2;
+            transform: scale(0);
+        }
+
+        .advantage-content {
+            padding-left: 30px;
+            position: relative;
+        }
+
+        .advantage-content h3 {
+            margin-bottom: 15px;
+            font-size: 28px;
+            font-weight: 600;
+            color: #1e3460;
+            position: relative;
+        }
+
+       
+
+        .advantage-content p {
+            font-size: 1rem;
+            line-height: 1.7;
+            color: #4a5568;
+            /* max-width: 90%; */
+        }
+
+        .advantage-number {
+            position: absolute;
+            top: -40px;
+            right: -50px;
+            font-size: 10rem;
+            font-weight: 800;
+            color: rgba(217, 33, 41, 0.05);
+            /* z-index: -1; */
+            line-height: 1;
+        }
+
+        @media (max-width: 768px) {
+            .split-title {
+                font-size: 3rem;
+            }
+            
+            .section-title {
+                margin-bottom: 80px;
+            }
+            
+            .title-mask {
+                height: 70px;
+            }
+            
+            .advantage-line {
+                left: 30px;
+            }
+            
+            .advantage-dot {
+                left: 22px;
+            }
+            
+            .advantage-marker {
+                min-width: 60px;
+            }
+            
+            .advantage-number {
+                font-size: 7rem;
+                top: -20px;
+                right: 0;
+            }
+        }
+
+      
+
+@media (max-width: 600px){
+      .container{
+        padding: 0;
+      }
+}
+
+
+
+
+
+
+
+
+
+
+
+
